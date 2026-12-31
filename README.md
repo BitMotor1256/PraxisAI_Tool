@@ -2,6 +2,8 @@
 
 AI 辅助开发所使用的工具集合。与 [PraxisUnity](https://github.com/BitMotor1256/PraxisUnity)（Unity 框架本体）相互独立，互不引用。
 
+仓库管理规则见 [docs/management-rules.md](docs/management-rules.md)。
+
 ## 仓库定位
 
 本仓库承载三类内容，均以「可单独搬走」为前提：
@@ -28,19 +30,19 @@ AI 辅助开发所使用的工具集合。与 [PraxisUnity](https://github.com/B
 ```
 PraxisAI_Tool/
 ├── skills/                  AI 技能定义
-│   └── <skill-name>/
+│   └── <skill-name>/        名称用 kebab-case
 │       ├── SKILL.md         必须：用途、触发条件、输入输出
 │       └── (资源文件)
 ├── tools/
 │   ├── html/                网页工具
 │   │   └── <tool-name>/
-│   │       ├── README.md    必须：用途、用法、已知局限
+│   │       ├── README.md    必须：做什么、怎么用、依赖什么、哪里不行
 │   │       └── index.html   入口
 │   └── cli/                 命令行工具
 │       └── <tool-name>/
-│           ├── README.md
+│           ├── README.md    必须：做什么、怎么用、依赖什么、哪里不行
 │           └── (入口脚本)
-├── docs/                    跨工具的说明、决策记录
+├── docs/                    跨工具的说明、决策记录、管理规则
 ├── .gitattributes
 ├── .gitignore
 ├── LICENSE
@@ -55,7 +57,21 @@ PraxisAI_Tool/
 4. 在本文件「工具索引」中登记一行
 5. 提交信息写清是新增还是修改哪个工具
 
-第 2 条不是形式要求。半年后你自己回来看，没有「已知局限」这一项的工具，你不敢用。
+第 2 条不是形式要求。半年后你自己回来看，没有「哪里不行」这一项的工具，你不敢用。
+
+## 新增一个技能的步骤
+
+1. 在 `skills/` 下建 `<skill-name>/`，名称用 kebab-case
+2. **必须写 SKILL.md**，包含：用途、触发条件、输入输出
+3. 资源文件放在该技能目录内
+4. 在本文件「技能索引」中登记一行
+5. 提交信息写清是新增还是修改哪个技能
+
+## 技能索引
+
+| 技能 | 说明 | 入口 |
+|---|---|---|
+| _(待添加)_ | | |
 
 ## 工具索引
 
