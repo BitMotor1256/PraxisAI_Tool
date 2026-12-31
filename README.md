@@ -2,7 +2,7 @@
 
 AI 辅助开发所使用的工具集合。与 [PraxisUnity](https://github.com/BitMotor1256/PraxisUnity)（Unity 框架本体）相互独立，互不引用。
 
-仓库管理规则见 [docs/management-rules.md](docs/management-rules.md)。
+仓库管理规则见 [docs/management-rules.md](docs/management-rules.md)。用浏览器打开根目录 [index.html](index.html) 可进入各网页工具。
 
 ## 仓库定位
 
@@ -43,6 +43,7 @@ PraxisAI_Tool/
 │           ├── README.md    必须：做什么、怎么用、依赖什么、哪里不行
 │           └── (入口脚本)
 ├── docs/                    跨工具的说明、决策记录、管理规则
+├── index.html               网页工具入口，只做导航，不是某个工具的入口
 ├── .gitattributes
 ├── .gitignore
 ├── LICENSE
@@ -55,7 +56,8 @@ PraxisAI_Tool/
 2. **必须写 README.md**，包含四要素：做什么、怎么用、依赖什么、哪里不行
 3. 入口文件放在该目录下，不放到仓库根
 4. 在本文件「工具索引」中登记一行
-5. 提交信息写清是新增还是修改哪个工具
+5. 若是网页工具，在根目录 `index.html` 补一张指向该工具入口的卡片
+6. 提交信息写清是新增还是修改哪个工具
 
 第 2 条不是形式要求。半年后你自己回来看，没有「哪里不行」这一项的工具，你不敢用。
 
