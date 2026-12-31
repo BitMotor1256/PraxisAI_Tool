@@ -61,7 +61,7 @@ PraxisAI_Tool/
 
 | 工具 | 类型 | 说明 | 入口 |
 |---|---|---|---|
-| _(待添加)_ | | | |
+| [提示词构建器](tools/html/prompt-generator/) | 网页工具 | 从真实标签拼出正向与负向提示词 | [index.html](tools/html/prompt-generator/index.html) |
 
 ## 许可证
 
